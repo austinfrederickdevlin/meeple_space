@@ -1,14 +1,106 @@
+@font-face {
+    font-family: 'MagicBalloon';
+    src: url('../../assests/fonts/MagicBalloonDemoRegular.ttf');
+}
+
+
+.halaman {
+    display: block;
+    width: 100%;
+    min-width: 1100px;
+}
+
+.menu-page {
+    width: 1000px;
+    margin: 0 auto;
+    padding: 30px 0 60px;
+}
+
+.menu-hero {
+    background: #cfe6f7;
+    border-radius: 18px;
+    padding: 40px 50px;
+}
+
+.menu-hero h1 {
+    font-family: 'MagicBalloon', sans-serif;
+    font-size: 46px;
+    color: #1f3a63;
+}
+
+.menu-hero p {
+    width: 360px;
+    color: #1f3a63;
+}
+
 .menu-filter {
-  display: flex;
-  gap: 12px;
-  margin: 26px 0 8px;
+    margin: 25px 0;
 }
-.menu-group-title {
-  color: var(--deep-navy);
-  font-weight: 800;
-  font-size: 16px;
-  margin: 26px 0 14px;
+
+.menu-filter a {
+    display: inline-block;
+    background: #fff1c2;
+    color: #1f3a63;
+    padding: 7px 22px;
+    border-radius: 20px;
+    margin-right: 8px;
+    font-weight: 600;
+    text-decoration: none;
 }
-.menu-page .menu-card .thumb {
-  aspect-ratio: 16 / 9;
+
+.menu-filter a.active {
+    background: #f5b800;
+}
+
+.menu-judul {
+    color: #1f3a63;
+    margin: 30px 0 14px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.menu-item {
+    background: #1f3a63;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.menu-item img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+    background: #c7d2de;
+}
+
+.menu-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    color: white;
+}
+
+.menu-info h3 {
+    font-size: 14px;
+}
+
+.menu-info p {
+    font-size: 12px;
+}
+
+.menu-tombol {
+    width: 30px;
+    height: 30px;
+    background: #f5b800;
+    color: #1f3a63;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 30px;
+    text-decoration: none;
+    font-weight: bold;
 }

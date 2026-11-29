@@ -1,16 +1,17 @@
 <?php
 require_once __DIR__ . '/../../middleware/auth.php';
 $authUser = getAuthUser();
+$halaman = basename($_SERVER['PHP_SELF']);
 ?>
 <header class="navbar">
     <div class="logo">
-        <img src="/assests/images/image.png" alt="Meeple Space">
+        <img src="/assests/images/Logo.png" alt="Meeple Space">
     </div>
     <nav class="nav-links">
-        <a href="/index.php" class="active">HOME</a>
-        <a href="/pages/boardgames.php">BOARDGAME</a>
-        <a href="/pages/menu.php">MENU</a>
-        <a href="/pages/booking.php">BOOKING</a>
+        <a href="/index.php" class="<?= $halaman === 'index.php' ? 'active' : '' ?>">HOME</a>
+        <a href="/pages/boardgames.php" class="<?= $halaman === 'boardgames.php' ? 'active' : '' ?>">BOARDGAME</a>
+        <a href="/pages/menu/menu.php" class="<?= $halaman === 'menu.php' ? 'active' : '' ?>">MENU</a>
+        <a href="/pages/booking.php" class="<?= $halaman === 'booking.php' ? 'active' : '' ?>">BOOKING</a>
     </nav>
     <?php if ($authUser): ?>
         <!-- Sudah login. TODO: arahkan ke halaman profil / panel admin kalau sudah dibuat (sementara: log out) -->
